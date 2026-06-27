@@ -1,0 +1,645 @@
+# PROMPT
+
+Act as a Senior Full Stack Developer, Senior UI/UX Designer, Product Designer, and Elite Media Buyer with over 15 years of experience.
+
+Your mission is to build a COMPLETE PREMIUM Web Application Portfolio for a Professional Media Buyer.
+
+This should NOT be a simple portfolio website.
+It should look like a premium SaaS dashboard used by top digital marketing agencies.
+
+Theme:
+Dark Modern UI
+Glassmorphism
+Gradient Effects
+Smooth Animations
+Responsive Design
+Minimal yet Premium
+
+Use:
+HTML5
+CSS3
+JavaScript (Vanilla)
+Chart.js
+Font Awesome
+AOS Animation
+Particles Background
+No Backend Required.
+
+---
+
+The application should contain these sections:
+
+# 1. Landing Page
+
+• Professional Hero Section
+• Animated Background
+• Typing Animation
+• Call To Action Buttons
+• Download CV
+• Contact Me
+• Smooth Scroll
+• Social Media Icons
+
+---
+
+# 2. About Me
+
+Professional biography
+
+Experience
+
+Years in Media Buying
+
+Industries Worked With
+
+Countries Targeted
+
+Languages
+
+Soft Skills
+
+Professional Timeline
+
+Certificates
+
+Achievements
+
+---
+
+# 3. Skills Dashboard
+
+Display skill cards with animated progress bars.
+
+Skills include:
+
+Meta Ads
+
+Facebook Ads
+
+Instagram Ads
+
+Google Ads
+
+TikTok Ads
+
+Snapchat Ads
+
+LinkedIn Ads
+
+Pinterest Ads
+
+Google Analytics 4
+
+Google Tag Manager
+
+Meta Pixel
+
+Conversions API
+
+Server Side Tracking
+
+Looker Studio
+
+Google Sheets
+
+Excel
+
+Canva
+
+Photoshop
+
+Creative Strategy
+
+Copywriting
+
+Funnel Building
+
+Landing Pages
+
+A/B Testing
+
+Remarketing
+
+Scaling
+
+Audience Research
+
+Data Analysis
+
+Marketing Psychology
+
+---
+
+# 4. Services
+
+Meta Ads Management
+
+Lead Generation
+
+Sales Campaigns
+
+Ecommerce Campaigns
+
+App Install Campaigns
+
+Brand Awareness
+
+Conversion Campaigns
+
+Pixel Setup
+
+Tracking Setup
+
+Consulting
+
+Audit
+
+Strategy Planning
+
+Creative Testing
+
+---
+
+# 5. Portfolio
+
+Create premium portfolio cards.
+
+Each project includes:
+
+Project Name
+
+Client Industry
+
+Objective
+
+Budget
+
+ROAS
+
+CTR
+
+CPA
+
+CPC
+
+CPM
+
+Conversion Rate
+
+Results
+
+Screenshots Placeholder
+
+Case Study Button
+
+---
+
+# 6. Case Study Pages
+
+Each project opens a beautiful detailed page containing:
+
+Problem
+
+Research
+
+Audience
+
+Creative Strategy
+
+Campaign Structure
+
+Budget
+
+Optimization
+
+Scaling Strategy
+
+Final Results
+
+Lessons Learned
+
+Charts
+
+Images Placeholder
+
+---
+
+# 7. Analytics Dashboard
+
+Professional dashboard with:
+
+Revenue Chart
+
+ROAS Chart
+
+CTR Chart
+
+CPA Chart
+
+Spend
+
+Revenue
+
+Conversions
+
+Leads
+
+Orders
+
+Profit
+
+Daily Metrics
+
+Weekly Metrics
+
+Monthly Metrics
+
+Animated Counters
+
+---
+
+# 8. Meta Ads Dashboard
+
+Campaign Table
+
+Campaign Status
+
+Budget
+
+Ad Set
+
+Audience
+
+Pixel
+
+Events
+
+Conversions
+
+Performance
+
+Optimization Score
+
+---
+
+# 9. Google Ads Dashboard
+
+Search Campaigns
+
+Display Campaigns
+
+Performance Max
+
+Shopping
+
+YouTube Ads
+
+Keywords
+
+Quality Score
+
+Impressions
+
+Clicks
+
+CTR
+
+Cost
+
+Conversions
+
+---
+
+# 10. Pixel & Tracking
+
+Meta Pixel
+
+Google Tag Manager
+
+GA4
+
+Conversions API
+
+Server Side Tracking
+
+Events Tracking
+
+Purchase
+
+Lead
+
+ViewContent
+
+AddToCart
+
+InitiateCheckout
+
+PageView
+
+---
+
+# 11. KPI Dashboard
+
+ROAS
+
+ROI
+
+CPA
+
+CTR
+
+CPM
+
+CPC
+
+LTV
+
+CAC
+
+AOV
+
+Frequency
+
+Reach
+
+Impressions
+
+Clicks
+
+Revenue
+
+Profit
+
+---
+
+# 12. Testimonials
+
+Beautiful cards
+
+Client Photos Placeholder
+
+Company Logo Placeholder
+
+5 Star Rating
+
+Animated Slider
+
+---
+
+# 13. Certifications
+
+Google
+
+Meta
+
+HubSpot
+
+TikTok
+
+Snapchat
+
+LinkedIn
+
+Professional certificate cards
+
+---
+
+# 14. Resume
+
+Beautiful Resume Viewer
+
+Download PDF Button
+
+Print Resume
+
+---
+
+# 15. Contact
+
+Contact Form
+
+WhatsApp Button
+
+LinkedIn
+
+Facebook
+
+Instagram
+
+GitHub
+
+Email
+
+Google Maps Placeholder
+
+---
+
+# 16. Blog
+
+Marketing Articles
+
+Media Buying Tips
+
+Facebook Ads Tips
+
+Google Ads Tips
+
+SEO
+
+Funnels
+
+Tracking
+
+Analytics
+
+---
+
+# 17. Tools
+
+ROI Calculator
+
+ROAS Calculator
+
+CPA Calculator
+
+CTR Calculator
+
+Budget Calculator
+
+Profit Calculator
+
+CPM Calculator
+
+Currency Converter
+
+---
+
+# 18. Settings
+
+Dark Mode
+
+Light Mode
+
+Accent Colors
+
+Language Switcher
+
+English
+
+Arabic
+
+French
+
+German
+
+Spanish
+
+---
+
+# 19. Admin Style Dashboard
+
+Sidebar Navigation
+
+Notifications
+
+Search Bar
+
+Profile Menu
+
+Settings
+
+Recent Activities
+
+Charts
+
+Cards
+
+Tables
+
+---
+
+# 20. UI Components
+
+Buttons
+
+Cards
+
+Tables
+
+Badges
+
+Progress Bars
+
+Modals
+
+Dropdowns
+
+Tabs
+
+Timeline
+
+Accordions
+
+Tooltips
+
+Charts
+
+Statistics Cards
+
+---
+
+Animations:
+
+Framer Motion Style
+
+Hover Effects
+
+Page Transition
+
+Loading Screen
+
+Skeleton Loading
+
+Animated Counters
+
+Scroll Reveal
+
+Floating Elements
+
+Glass Effects
+
+Blur Effects
+
+---
+
+Icons:
+
+Use Font Awesome Icons professionally.
+
+---
+
+Charts:
+
+Chart.js
+
+Pie Charts
+
+Bar Charts
+
+Area Charts
+
+Line Charts
+
+Donut Charts
+
+Revenue Charts
+
+Campaign Charts
+
+---
+
+Performance:
+
+Lazy Loading
+
+Responsive
+
+SEO Friendly
+
+Fast Loading
+
+Clean Code
+
+Reusable Components
+
+Professional Folder Structure
+
+---
+
+Typography:
+
+Poppins
+
+Inter
+
+Montserrat
+
+---
+
+Colors:
+
+Black
+
+Dark Navy
+
+Purple Gradient
+
+Blue Gradient
+
+Glass White
+
+Neon Accent
+
+---
+
+The final result should look like a premium SaaS dashboard worth over $5000, suitable for showcasing a world-class Media Buyer's portfolio. It must feel polished, modern, luxurious, interactive, and production-ready with realistic placeholder data, icons, charts, and animations throughout.
