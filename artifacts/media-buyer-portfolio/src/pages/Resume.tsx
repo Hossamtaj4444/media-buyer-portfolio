@@ -1,6 +1,5 @@
 import { motion } from "framer-motion";
-import { Download, Printer, Mail, MapPin, Globe } from "lucide-react";
-import { SiLinkedin } from "react-icons/si";
+import { Download, Printer, Mail, MapPin, Globe, Linkedin } from "lucide-react";
 
 export default function Resume() {
   const handlePrint = () => {
@@ -41,7 +40,7 @@ export default function Resume() {
             <div className="flex items-center gap-1"><Mail className="w-4 h-4" /> alex@mediapro.com</div>
             <div className="flex items-center gap-1"><Globe className="w-4 h-4" /> mediapro.com</div>
             <div className="flex items-center gap-1"><MapPin className="w-4 h-4" /> New York, NY</div>
-            <div className="flex items-center gap-1"><SiLinkedin className="w-4 h-4" /> linkedin.com/in/alexmediapro</div>
+            <div className="flex items-center gap-1"><Linkedin className="w-4 h-4" /> linkedin.com/in/alexmediapro</div>
           </div>
         </div>
 

@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import { Mail, MessageSquare, MapPin, Send } from "lucide-react";
-import { SiLinkedin, SiGithub, SiInstagram, SiWhatsapp } from "react-icons/si";
+import { Mail, MessageSquare, MapPin, Send, Linkedin } from "lucide-react";
+import { SiGithub, SiInstagram, SiWhatsapp } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -75,7 +75,7 @@ export default function Contact() {
               <div className="text-sm text-muted-foreground mb-4">Connect on Social</div>
               <div className="flex gap-4">
                 <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center hover:bg-[#0A66C2] hover:text-white transition-colors">
-                  <SiLinkedin className="w-5 h-5" />
+                  <Linkedin className="w-5 h-5" />
                 </a>
                 <a href="#" className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center hover:bg-pink-600 hover:text-white transition-colors">
                   <SiInstagram className="w-5 h-5" />

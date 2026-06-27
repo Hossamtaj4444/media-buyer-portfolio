@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { Award, CheckCircle, ExternalLink } from "lucide-react";
-import { SiGoogle, SiMeta, SiHubspot, SiTiktok, SiSnapchat, SiLinkedin } from "react-icons/si";
+import { SiGoogle, SiMeta, SiHubspot, SiTiktok, SiSnapchat } from "react-icons/si";
+import { Linkedin as LinkedinIcon } from "lucide-react";
 
 export default function Certifications() {
   const certifications = [
@@ -47,7 +48,7 @@ export default function Certifications() {
     {
       title: "LinkedIn Marketing Solutions Fundamentals",
       org: "LinkedIn",
-      icon: SiLinkedin,
+      icon: LinkedinIcon,
       color: "text-[#0A66C2]",
       date: "Valid until 2025",
       id: "LI-59283746",

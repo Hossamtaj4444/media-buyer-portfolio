@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { useState } from "react";
-import { SiGoogle, SiMeta, SiTiktok, SiSnapchat, SiPinterest, SiLinkedin, SiCanva, SiAdobephotoshop, SiGooglesheets } from "react-icons/si";
-import { Database, Target, Lightbulb, Code2 } from "lucide-react";
+import { SiGoogle, SiMeta, SiTiktok, SiSnapchat, SiPinterest, SiCanva, SiGooglesheets } from "react-icons/si";
+import { Image, Database, Target, Lightbulb, Code2, Linkedin as LinkedinIcon } from "lucide-react";
 
 export default function Skills() {
   const categories = [
@@ -15,7 +15,7 @@ export default function Skills() {
         { name: "Google Ads", value: 92, icon: SiGoogle },
         { name: "TikTok Ads", value: 88, icon: SiTiktok },
         { name: "Snapchat Ads", value: 82, icon: SiSnapchat },
-        { name: "LinkedIn Ads", value: 79, icon: SiLinkedin },
+        { name: "LinkedIn Ads", value: 79, icon: LinkedinIcon },
         { name: "Pinterest Ads", value: 75, icon: SiPinterest },
       ]
     },
@@ -60,7 +60,7 @@ export default function Skills() {
         { name: "Google Sheets", value: 85, icon: SiGooglesheets },
         { name: "Excel", value: 80 },
         { name: "Canva", value: 78, icon: SiCanva },
-        { name: "Photoshop", value: 72, icon: SiAdobephotoshop },
+        { name: "Photoshop", value: 72, icon: Image },
       ]
     }
   ];
