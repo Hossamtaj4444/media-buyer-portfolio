@@ -1,0 +1,250 @@
+IMPORTANT — READ THIS FIRST
+
+This prompt is an EXTENSION ONLY.
+
+DO NOT redesign the application.
+
+DO NOT rebuild the project.
+
+DO NOT replace any component.
+
+DO NOT modify the current layout.
+
+DO NOT change spacing.
+
+DO NOT change typography.
+
+DO NOT change colors.
+
+DO NOT change animations.
+
+DO NOT remove any existing feature.
+
+DO NOT rename any existing section.
+
+DO NOT reorganize pages.
+
+DO NOT replace existing charts.
+
+DO NOT replace existing cards.
+
+DO NOT replace existing dashboard.
+
+DO NOT replace existing icons.
+
+DO NOT modify responsiveness.
+
+DO NOT modify routing.
+
+DO NOT modify file structure.
+
+DO NOT modify component hierarchy.
+
+DO NOT modify CSS architecture.
+
+DO NOT modify Tailwind configuration.
+
+DO NOT modify existing React components.
+
+DO NOT remove existing JavaScript.
+
+DO NOT change transitions.
+
+DO NOT change hover effects.
+
+DO NOT change glassmorphism.
+
+DO NOT change gradients.
+
+DO NOT change shadows.
+
+DO NOT change navbar.
+
+DO NOT change footer.
+
+DO NOT change landing page.
+
+DO NOT change portfolio.
+
+DO NOT change analytics.
+
+DO NOT change dashboards.
+
+DO NOT change resume.
+
+DO NOT change testimonials.
+
+DO NOT change contact section.
+
+DO NOT change existing services.
+
+DO NOT touch anything already built.
+
+Only ADD new sections.
+
+Everything must match the existing design perfectly.
+
+Every new section must inherit the current design system automatically.
+
+Use the same:
+
+Typography
+
+Cards
+
+Animations
+
+Buttons
+
+Spacing
+
+Border Radius
+
+Shadows
+
+Glow Effects
+
+Glass Effects
+
+Transitions
+
+Icons
+
+Dark Theme
+
+Responsive Behaviour
+
+Use reusable components only.
+
+Never duplicate code.
+
+Maintain production quality.
+
+-----------------------------------------
+
+PERSONAL BRANDING
+
+My Full Name
+
+Hossam Mohamed
+
+Use this name only in newly added sections.
+
+Do NOT rename existing placeholders unless they are generic.
+
+Professional Title
+
+Elite Media Buyer
+
+Performance Marketing Specialist
+
+Meta Ads Expert
+
+Google Ads Expert
+
+Growth Marketing Consultant
+
+-----------------------------------------
+
+PROFILE IMAGE
+
+Create a Profile Image Component.
+
+Current Image
+
+Premium Placeholder Avatar
+
+Future Image Path
+
+/public/images/profile.jpg
+
+When profile.jpg is replaced,
+the website must automatically update.
+
+Add
+
+Glass Border
+
+Glow
+
+Professional Shadow
+
+Hover Zoom
+
+Verified Badge
+
+Online Status Badge
+
+Small Ring Animation
+
+-----------------------------------------
+
+SOCIAL MEDIA HUB
+
+Create a completely NEW section.
+
+Do not merge it with Contact.
+
+Title
+
+Connect With Me
+
+Subtitle
+
+Let's Build Something Amazing Together
+
+Create Premium Glass Cards.
+
+Include Icons Only.
+
+Placeholder Links
+
+#
+
+Platforms
+
+Facebook
+
+Instagram
+
+LinkedIn
+
+TikTok
+
+YouTube
+
+GitHub
+
+X
+
+WhatsApp
+
+Telegram
+
+Discord
+
+Threads
+
+Email
+
+Website
+
+Each Card Includes
+
+Animated Icon
+
+Gradient Background
+
+Hover Glow
+
+Hover Lift
+
+Glass Effect
+
+Rounded Corners
+
+Subtle Floating Animation
+
+Open in New Tab
+
+Responsive Grid

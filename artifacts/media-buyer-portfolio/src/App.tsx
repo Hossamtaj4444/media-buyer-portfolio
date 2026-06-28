@@ -8,7 +8,7 @@ import {
   Home as HomeIcon, User, Code2, Briefcase, FolderOpen, 
   BarChart3, LayoutDashboard, Search, PieChart, 
   Target, MessageSquare, Award, BookOpen, 
-  Calculator, Mail, FileText, Menu, X
+  Calculator, Mail, FileText, Menu, X, Share2
 } from "lucide-react";
 import { useState } from "react";
 
@@ -29,6 +29,7 @@ import Blog from "@/pages/Blog";
 import Tools from "@/pages/Tools";
 import Contact from "@/pages/Contact";
 import Resume from "@/pages/Resume";
+import SocialHub from "@/pages/SocialHub";
 
 const queryClient = new QueryClient();
 
@@ -53,6 +54,7 @@ function Sidebar() {
     { href: "/tools", label: "Tools", icon: Calculator },
     { href: "/contact", label: "Contact", icon: Mail },
     { href: "/resume", label: "Resume", icon: FileText },
+    { href: "/social", label: "Social Hub", icon: Share2 },
   ];
 
   return (
@@ -131,6 +133,7 @@ function Router() {
         <Route path="/tools" component={Tools} />
         <Route path="/contact" component={Contact} />
         <Route path="/resume" component={Resume} />
+        <Route path="/social" component={SocialHub} />
         <Route component={NotFound} />
       </Switch>
     </Layout>
