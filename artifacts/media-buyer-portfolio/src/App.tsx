@@ -9,7 +9,8 @@ import {
   BarChart3, LayoutDashboard, Search, PieChart, 
   Target, MessageSquare, Award, BookOpen, 
   Calculator, Mail, FileText, Menu, X, Share2,
-  GraduationCap, Library, Layers, Bot, BadgeCheck, FlaskConical
+  GraduationCap, Library, Layers, Bot, BadgeCheck, FlaskConical,
+  ShoppingBag, DollarSign, ShoppingCart, LogIn, UserPlus, Settings, Shield
 } from "lucide-react";
 import { useState, lazy, Suspense } from "react";
 import siteConfig from "@/config/site-config";
@@ -39,6 +40,15 @@ const LearningHub        = lazy(() => import("@/pages/LearningHub"));
 const AITools            = lazy(() => import("@/pages/AITools"));
 const CertificationTracker = lazy(() => import("@/pages/CertificationTracker"));
 const MarketingToolsLab  = lazy(() => import("@/pages/MarketingToolsLab"));
+const Calculators        = lazy(() => import("@/pages/Calculators"));
+const PremiumStore       = lazy(() => import("@/pages/PremiumStore"));
+const Pricing            = lazy(() => import("@/pages/Pricing"));
+const Checkout           = lazy(() => import("@/pages/Checkout"));
+const Login              = lazy(() => import("@/pages/auth/Login"));
+const Register           = lazy(() => import("@/pages/auth/Register"));
+const ForgotPassword     = lazy(() => import("@/pages/auth/ForgotPassword"));
+const AccountProfile     = lazy(() => import("@/pages/account/AccountProfile"));
+const Admin              = lazy(() => import("@/pages/Admin"));
 
 const queryClient = new QueryClient();
 
@@ -70,6 +80,14 @@ function Sidebar() {
     { href: "/ai-tools", label: "AI Tools", icon: Bot },
     { href: "/cert-tracker", label: "Cert Tracker", icon: BadgeCheck },
     { href: "/tools-lab", label: "Tools Lab", icon: FlaskConical },
+    { href: "/calculators", label: "Marketing Calculators", icon: Calculator },
+    { href: "/store", label: "Premium Store", icon: ShoppingBag },
+    { href: "/pricing", label: "Pricing", icon: DollarSign },
+    { href: "/checkout", label: "Checkout", icon: ShoppingCart },
+    { href: "/auth/login", label: "Sign In", icon: LogIn },
+    { href: "/auth/register", label: "Register", icon: UserPlus },
+    { href: "/account/profile", label: "My Account", icon: User },
+    { href: "/admin", label: "Admin Panel", icon: Shield },
   ];
 
   return (
@@ -162,6 +180,15 @@ function Router() {
         <Route path="/ai-tools" component={AITools} />
         <Route path="/cert-tracker" component={CertificationTracker} />
         <Route path="/tools-lab" component={MarketingToolsLab} />
+        <Route path="/calculators" component={Calculators} />
+        <Route path="/store" component={PremiumStore} />
+        <Route path="/pricing" component={Pricing} />
+        <Route path="/checkout" component={Checkout} />
+        <Route path="/auth/login" component={Login} />
+        <Route path="/auth/register" component={Register} />
+        <Route path="/auth/forgot-password" component={ForgotPassword} />
+        <Route path="/account/profile" component={AccountProfile} />
+        <Route path="/admin" component={Admin} />
         <Route component={NotFound} />
       </Switch>
       </Suspense>

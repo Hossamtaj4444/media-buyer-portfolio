@@ -1,0 +1,513 @@
+````text
+====================================================
+PREMIUM SAAS EXPANSION
+MARKETING CALCULATOR SUITE + PAYMENTS
+====================================================
+
+IMPORTANT
+
+THIS IS AN EXTENSION ONLY.
+
+DO NOT redesign anything.
+
+DO NOT replace any existing component.
+
+DO NOT modify existing pages.
+
+DO NOT change colors.
+
+DO NOT change spacing.
+
+DO NOT change typography.
+
+DO NOT modify animations.
+
+DO NOT change dashboards.
+
+DO NOT touch portfolio.
+
+DO NOT touch landing page.
+
+DO NOT touch analytics.
+
+DO NOT touch previous sections.
+
+DO NOT refactor the project.
+
+DO NOT remove code.
+
+DO NOT rename components.
+
+ONLY ADD THE FOLLOWING MODULES.
+
+Every new module must automatically inherit the existing design system.
+
+====================================================
+NEW MODULE
+
+MARKETING CALCULATOR SUITE
+====================================================
+
+Create a completely new premium module.
+
+This module should feel like a professional SaaS application.
+
+Create a dedicated page.
+
+Navigation Item
+
+Marketing Calculators
+
+Dashboard Includes
+
+Search
+
+Categories
+
+Favorites
+
+Recent Calculations
+
+History
+
+Pinned Calculators
+
+Dark Theme
+
+Glass UI
+
+Animated Cards
+
+Responsive Layout
+
+====================================================
+CALCULATORS
+====================================================
+
+Create fully working calculators with editable inputs, validation, formulas, live updates, clear explanations, copy results, and reset buttons.
+
+Meta & Performance Marketing:
+- CPC Calculator
+- CPM Calculator
+- CPA Calculator
+- CTR Calculator
+- ROAS Calculator
+- ROI Calculator
+- CAC Calculator
+- LTV Calculator
+- AOV Calculator
+- Conversion Rate Calculator
+- Cost Per Lead Calculator
+- Cost Per Purchase Calculator
+- Revenue Calculator
+- Profit Calculator
+- Break-even ROAS Calculator
+- Break-even CPA Calculator
+- Daily Budget Calculator
+- Monthly Budget Calculator
+- Frequency Calculator
+- Reach Calculator
+- Impressions Calculator
+
+Google Ads:
+- Quality Score Estimator
+- Keyword CPC Estimator
+- Search Budget Planner
+- Display Budget Planner
+- Performance Max Budget Planner
+
+Ecommerce:
+- Revenue Forecast
+- Gross Profit
+- Net Profit
+- Refund Rate
+- Repeat Purchase Rate
+- Customer Lifetime Value
+- Average Order Value
+
+Finance:
+- Margin Calculator
+- Percentage Calculator
+- Commission Calculator
+- Growth Calculator
+- Compound Growth Calculator
+- Currency Converter
+
+====================================================
+CALCULATOR EXPERIENCE
+====================================================
+
+```text
+====================================================
+INTERACTIVE LEARNING MODE
+====================================================
+
+Every calculator must be more than just a calculator.
+
+Transform every calculator into an educational tool.
+
+After displaying the calculation result, automatically show a professional educational panel.
+
+The educational panel must include:
+
+• What this metric means.
+
+• Why marketers use it.
+
+• When to use it.
+
+• Why it is important.
+
+• Industry benchmark values.
+
+• Good vs Bad ranges.
+
+• Common beginner mistakes.
+
+• How to improve this metric.
+
+• Optimization tips.
+
+• Real-world Meta Ads examples.
+
+• Real-world Google Ads examples.
+
+• Ecommerce examples.
+
+• Small visual chart explaining the metric.
+
+• Color indicators:
+
+Green = Excellent
+
+Yellow = Average
+
+Red = Needs Improvement
+
+• Professional recommendations based on the calculated result.
+
+Example:
+
+If ROAS is 1.8
+
+Show:
+
+"This campaign is not yet profitable.
+Consider improving creatives, targeting or landing page before scaling."
+
+If CTR is below 1%
+
+Show:
+
+"Low CTR usually indicates weak creatives or poor audience targeting."
+
+If CPA is too high
+
+Show:
+
+"Try narrowing the audience, improving creatives, or increasing conversion rate."
+
+====================================================
+LEARNING EXAMPLES
+====================================================
+
+Every calculator must include:
+
+Worked Example
+
+Step-by-step Calculation
+
+Formula Explanation
+
+Business Use Case
+
+Marketing Tips
+
+Optimization Recommendations
+
+Frequently Asked Questions (FAQ)
+
+Best Practices
+
+Common Mistakes
+
+Related Metrics
+
+Related Calculators
+
+Quick Navigation to Similar KPIs
+
+====================================================
+SMART KPI INSIGHTS
+====================================================
+
+The system should intelligently analyze the user's entered values.
+
+Based on the results, display personalized marketing insights.
+
+Examples:
+
+Excellent Performance
+
+Needs Improvement
+
+Average Performance
+
+Potential Scaling Opportunity
+
+High Acquisition Cost
+
+Low Conversion Rate
+
+Healthy ROAS
+
+Low Profit Margin
+
+====================================================
+NO BACKEND REQUIRED
+
+Everything should work on the frontend only using JavaScript.
+
+No APIs.
+
+No database.
+
+No authentication.
+
+Use realistic calculations and educational content.
+
+====================================================
+FINAL GOAL
+
+The Marketing Calculator Suite should feel like a premium educational SaaS product, combining powerful calculators with practical learning, interactive guidance, and real-world marketing insights.
+
+It should become one of the strongest features of the entire website.
+```
+
+
+Each calculator must include:
+
+Title
+
+Description
+
+Formula Explanation
+
+Input Fields
+
+Validation
+
+Instant Results
+
+Animated Number Counters
+
+Interactive Charts (where applicable)
+
+Copy Result
+
+Download PDF Placeholder
+
+Share Result Placeholder
+
+Reset Button
+
+Example Values
+
+Educational Notes
+
+Tooltips explaining every metric
+
+Mobile Responsive Design
+
+====================================================
+LEARNING MODE
+====================================================
+
+Each calculator should include a "Learn This Metric" panel explaining:
+
+- What the metric means.
+- Why it matters.
+- How to improve it.
+- Common mistakes.
+- Practical examples.
+
+====================================================
+PAYMENT SYSTEM (UI PREPARATION ONLY)
+====================================================
+
+Prepare the UI and architecture only.
+
+Do NOT implement backend payment processing.
+
+Create:
+
+Premium Store
+
+Pricing Page
+
+Checkout Page
+
+Order Summary
+
+Billing Information
+
+Payment Method Selection
+
+Invoice Placeholder
+
+Purchase Success Page
+
+Purchase Failed Page
+
+Coupon Field
+
+Order History Placeholder
+
+====================================================
+PAYMENT PROVIDERS (PLACEHOLDERS)
+====================================================
+
+Prepare integration points for:
+
+Stripe
+
+PayPal
+
+Paymob
+
+Fawry
+
+Vodafone Cash
+
+No API keys.
+
+No backend.
+
+Architecture only.
+
+====================================================
+PREMIUM CONTENT
+====================================================
+
+Prepare purchasable sections for:
+
+Courses
+
+Books
+
+Templates
+
+Marketing Checklists
+
+Case Studies
+
+Downloads
+
+Marketing Tools
+
+AI Prompts
+
+Digital Products
+
+Each product card includes:
+
+Thumbnail Placeholder
+
+Price
+
+Old Price
+
+Discount Badge
+
+Description
+
+Category
+
+Preview Button
+
+Buy Now Button
+
+Add To Cart Button
+
+Wishlist Button
+
+====================================================
+USER ACCOUNT (UI ONLY)
+====================================================
+
+Prepare screens for:
+
+Login
+
+Register
+
+Forgot Password
+
+My Profile
+
+My Orders
+
+Downloads
+
+Saved Calculations
+
+Wishlist
+
+Certificates
+
+Learning Progress
+
+Invoices
+
+Account Settings
+
+====================================================
+ADMIN PREPARATION
+====================================================
+
+Create admin UI placeholders for:
+
+Products
+
+Orders
+
+Coupons
+
+Users
+
+Payments
+
+Analytics
+
+Downloads
+
+Courses
+
+Books
+
+Calculators
+
+====================================================
+FINAL REQUIREMENTS
+====================================================
+
+Everything must perfectly match the existing design.
+
+No existing page should change.
+
+No existing layout should change.
+
+No existing animation should change.
+
+No existing color should change.
+
+Only add new modules.
+
+Deliver production-ready code.
+
+Maintain reusable components.
+
+Keep clean architecture.
+
+The new modules should feel like they have always been part of the original project.
+````
