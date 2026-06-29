@@ -20,7 +20,7 @@ const LS_FAV = "hm-calc-favorites";
 const LS_HIST = "hm-calc-history";
 const LS_PINNED = "hm-calc-pinned";
 
-const loadLS = <T>(key: string, fallback: T): T => {
+const loadLS = <T,>(key: string, fallback: T): T => {
   try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : fallback; }
   catch { return fallback; }
 };
@@ -404,7 +404,7 @@ export default function Calculators() {
     <div className="max-w-7xl mx-auto space-y-8">
       {/* Header */}
       <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="space-y-2">
-        <h1 className="text-4xl font-bold text-foreground">Marketing Calculator Suite</h1>
+        <h1 className="text-4xl font-bold text-foreground">Performance Toolkit</h1>
         <p className="text-xl text-muted-foreground">39 professional calculators with educational insights for performance marketers.</p>
       </motion.div>
 
@@ -430,7 +430,7 @@ export default function Calculators() {
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <input
             type="text"
-            placeholder="Search calculators… (CPC, ROAS, LTV, CTR…)"
+            placeholder="Search performance tools… (CPC, ROAS, LTV, CTR…)"
             value={search}
             onChange={e => setSearch(e.target.value)}
             className="w-full pl-10 pr-4 py-3 rounded-2xl border border-border bg-card/50 backdrop-blur text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary/50 transition-all"

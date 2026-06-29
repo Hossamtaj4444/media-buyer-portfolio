@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Link } from "wouter";
 import { ArrowRight, Download, BarChart2, Target, Users, Zap, Github, Linkedin, Instagram, Twitter } from "lucide-react";
 import { SiMeta } from "react-icons/si";
+import siteConfig from "@/config/site-config";
 
 const Typewriter = ({ words }: { words: string[] }) => {
   const [index, setIndex] = useState(0);
@@ -91,10 +92,10 @@ export default function Home() {
             View Portfolio
             <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
           </Link>
-          <Link href="/resume" className="group flex items-center justify-center gap-2 bg-secondary text-secondary-foreground border border-border px-8 py-4 rounded-full font-bold text-lg hover:bg-secondary/80 transition-all w-full sm:w-auto">
+          <a href={siteConfig.personal.resumeFile} target="_blank" rel="noreferrer" className="group flex items-center justify-center gap-2 bg-secondary text-secondary-foreground border border-border px-8 py-4 rounded-full font-bold text-lg hover:bg-secondary/80 transition-all w-full sm:w-auto">
             Download CV
             <Download className="w-5 h-5 group-hover:-translate-y-1 transition-transform" />
-          </Link>
+          </a>
         </motion.div>
 
         <motion.div

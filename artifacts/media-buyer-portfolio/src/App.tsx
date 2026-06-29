@@ -8,9 +8,8 @@ import {
   Home as HomeIcon, User, Code2, Briefcase, FolderOpen, 
   BarChart3, LayoutDashboard, Search, PieChart, 
   Target, MessageSquare, Award, BookOpen, 
-  Calculator, Mail, FileText, Menu, X, Share2,
-  GraduationCap, Library, Layers, Bot, BadgeCheck, FlaskConical,
-  ShoppingBag, DollarSign, ShoppingCart, LogIn, UserPlus, Settings, Shield
+  Calculator, Mail, Menu, X, Share2,
+  GraduationCap, Library, ShoppingBag, DollarSign, ShoppingCart, LogIn, UserPlus, Shield
 } from "lucide-react";
 import { useState, lazy, Suspense } from "react";
 import siteConfig from "@/config/site-config";
@@ -30,16 +29,10 @@ const Tracking           = lazy(() => import("@/pages/Tracking"));
 const Testimonials       = lazy(() => import("@/pages/Testimonials"));
 const Certifications     = lazy(() => import("@/pages/Certifications"));
 const Blog               = lazy(() => import("@/pages/Blog"));
-const Tools              = lazy(() => import("@/pages/Tools"));
 const Contact            = lazy(() => import("@/pages/Contact"));
-const Resume             = lazy(() => import("@/pages/Resume"));
 const SocialHub          = lazy(() => import("@/pages/SocialHub"));
 const CoursesCenter      = lazy(() => import("@/pages/CoursesCenter"));
 const DigitalLibrary     = lazy(() => import("@/pages/DigitalLibrary"));
-const LearningHub        = lazy(() => import("@/pages/LearningHub"));
-const AITools            = lazy(() => import("@/pages/AITools"));
-const CertificationTracker = lazy(() => import("@/pages/CertificationTracker"));
-const MarketingToolsLab  = lazy(() => import("@/pages/MarketingToolsLab"));
 const Calculators        = lazy(() => import("@/pages/Calculators"));
 const PremiumStore       = lazy(() => import("@/pages/PremiumStore"));
 const Pricing            = lazy(() => import("@/pages/Pricing"));
@@ -56,38 +49,57 @@ function Sidebar() {
   const [location] = useLocation();
   const [isOpen, setIsOpen] = useState(false);
 
-  const links = [
-    { href: "/", label: "Home", icon: HomeIcon },
-    { href: "/about", label: "About Me", icon: User },
-    { href: "/skills", label: "Skills", icon: Code2 },
-    { href: "/services", label: "Services", icon: Briefcase },
-    { href: "/portfolio", label: "Portfolio", icon: FolderOpen },
-    { href: "/analytics", label: "Analytics", icon: BarChart3 },
-    { href: "/meta-ads", label: "Meta Ads", icon: LayoutDashboard },
-    { href: "/google-ads", label: "Google Ads", icon: Search },
-    { href: "/kpi", label: "KPIs", icon: PieChart },
-    { href: "/tracking", label: "Tracking", icon: Target },
-    { href: "/testimonials", label: "Testimonials", icon: MessageSquare },
-    { href: "/certifications", label: "Certifications", icon: Award },
-    { href: "/blog", label: "Blog", icon: BookOpen },
-    { href: "/tools", label: "Tools", icon: Calculator },
-    { href: "/contact", label: "Contact", icon: Mail },
-    { href: "/resume", label: "Resume", icon: FileText },
-    { href: "/social", label: "Social Hub", icon: Share2 },
-    { href: "/courses", label: "Courses Center", icon: GraduationCap },
-    { href: "/library", label: "Digital Library", icon: Library },
-    { href: "/learning", label: "Learning Hub", icon: Layers },
-    { href: "/ai-tools", label: "AI Tools", icon: Bot },
-    { href: "/cert-tracker", label: "Cert Tracker", icon: BadgeCheck },
-    { href: "/tools-lab", label: "Tools Lab", icon: FlaskConical },
-    { href: "/calculators", label: "Marketing Calculators", icon: Calculator },
-    { href: "/store", label: "Premium Store", icon: ShoppingBag },
-    { href: "/pricing", label: "Pricing", icon: DollarSign },
-    { href: "/checkout", label: "Checkout", icon: ShoppingCart },
-    { href: "/auth/login", label: "Sign In", icon: LogIn },
-    { href: "/auth/register", label: "Register", icon: UserPlus },
-    { href: "/account/profile", label: "My Account", icon: User },
-    { href: "/admin", label: "Admin Panel", icon: Shield },
+  const navGroups = [
+    {
+      title: "Main",
+      links: [
+        { href: "/", label: "Home", icon: HomeIcon },
+        { href: "/about", label: "About Me", icon: User },
+        { href: "/skills", label: "Skills", icon: Code2 },
+        { href: "/services", label: "Services", icon: Briefcase },
+        { href: "/portfolio", label: "Portfolio", icon: FolderOpen },
+      ],
+    },
+    {
+      title: "Performance",
+      links: [
+        { href: "/analytics", label: "Analytics", icon: BarChart3 },
+        { href: "/meta-ads", label: "Meta Ads", icon: LayoutDashboard },
+        { href: "/google-ads", label: "Google Ads", icon: Search },
+        { href: "/kpi", label: "KPIs", icon: PieChart },
+        { href: "/tracking", label: "Tracking", icon: Target },
+        { href: "/tools", label: "Performance Toolkit", icon: Calculator },
+      ],
+    },
+    {
+      title: "Resources",
+      links: [
+        { href: "/testimonials", label: "Testimonials", icon: MessageSquare },
+        { href: "/certifications", label: "Certifications", icon: Award },
+        { href: "/blog", label: "Blog", icon: BookOpen },
+        { href: "/contact", label: "Contact", icon: Mail },
+        { href: "/social", label: "Social Hub", icon: Share2 },
+        { href: "/courses", label: "Courses Center", icon: GraduationCap },
+        { href: "/library", label: "Digital Library", icon: Library },
+      ],
+    },
+    {
+      title: "Commerce",
+      links: [
+        { href: "/store", label: "Premium Store", icon: ShoppingBag },
+        { href: "/pricing", label: "Pricing", icon: DollarSign },
+        { href: "/checkout", label: "Checkout", icon: ShoppingCart },
+      ],
+    },
+    {
+      title: "Account",
+      links: [
+        { href: "/auth/login", label: "Sign In", icon: LogIn },
+        { href: "/auth/register", label: "Register", icon: UserPlus },
+        { href: "/account/profile", label: "My Account", icon: User },
+        { href: "/admin", label: "Admin Panel", icon: Shield },
+      ],
+    },
   ];
 
   return (
@@ -113,20 +125,29 @@ function Sidebar() {
         </div>
 
         <div className="flex-1 overflow-y-auto py-4 scrollbar-none">
-          <nav className="space-y-1 px-3">
-            {links.map((link) => (
-              <Link 
-                key={link.href} 
-                href={link.href}
-                className={`
-                  flex items-center gap-3 px-3 py-2.5 rounded-lg transition-all
-                  ${location === link.href ? 'bg-primary text-primary-foreground shadow-md' : 'text-muted-foreground hover:bg-secondary hover:text-foreground'}
-                `}
-                onClick={() => setIsOpen(false)}
-              >
-                <link.icon className={`w-4 h-4 ${location === link.href ? '' : 'opacity-70'}`} />
-                <span className="text-sm font-medium">{link.label}</span>
-              </Link>
+          <nav className="space-y-6 px-3">
+            {navGroups.map((group) => (
+              <div key={group.title}>
+                <p className="px-3 mb-2 text-[11px] uppercase tracking-[0.24em] text-muted-foreground">
+                  {group.title}
+                </p>
+                <div className="space-y-1">
+                  {group.links.map((link) => (
+                    <Link 
+                      key={link.href} 
+                      href={link.href}
+                      className={
+                        `flex items-center gap-3 px-3 py-2.5 rounded-lg transition-all
+                        ${location === link.href ? 'bg-primary text-primary-foreground shadow-md' : 'text-muted-foreground hover:bg-secondary hover:text-foreground'}
+                      `}
+                      onClick={() => setIsOpen(false)}
+                    >
+                      <link.icon className={`w-4 h-4 ${location === link.href ? '' : 'opacity-70'}`} />
+                      <span className="text-sm font-medium">{link.label}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
             ))}
           </nav>
         </div>
@@ -170,17 +191,11 @@ function Router() {
         <Route path="/testimonials" component={Testimonials} />
         <Route path="/certifications" component={Certifications} />
         <Route path="/blog" component={Blog} />
-        <Route path="/tools" component={Tools} />
+        <Route path="/tools" component={Calculators} />
         <Route path="/contact" component={Contact} />
-        <Route path="/resume" component={Resume} />
         <Route path="/social" component={SocialHub} />
         <Route path="/courses" component={CoursesCenter} />
         <Route path="/library" component={DigitalLibrary} />
-        <Route path="/learning" component={LearningHub} />
-        <Route path="/ai-tools" component={AITools} />
-        <Route path="/cert-tracker" component={CertificationTracker} />
-        <Route path="/tools-lab" component={MarketingToolsLab} />
-        <Route path="/calculators" component={Calculators} />
         <Route path="/store" component={PremiumStore} />
         <Route path="/pricing" component={Pricing} />
         <Route path="/checkout" component={Checkout} />
