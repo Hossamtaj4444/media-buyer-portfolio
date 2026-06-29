@@ -1,6 +1,8 @@
 import { motion } from "framer-motion";
-import { User, Award, Globe, Briefcase, Calendar } from "lucide-react";
+import { Award, Globe, Briefcase, Calendar, Mail, MapPin } from "lucide-react";
 import { SiGoogle, SiMeta, SiTiktok } from "react-icons/si";
+import siteConfig from "@/config/site-config";
+import ProfileImage from "@/components/ProfileImage";
 
 export default function About() {
   const milestones = [
@@ -30,28 +32,46 @@ export default function About() {
           className="md:col-span-1"
         >
           <div className="p-6 rounded-2xl bg-card/50 border border-border backdrop-blur-md sticky top-6">
-            <div className="w-48 h-48 mx-auto rounded-full bg-gradient-to-br from-primary to-blue-500 p-1 mb-6">
-              <div className="w-full h-full rounded-full bg-card flex items-center justify-center overflow-hidden">
-                <User className="w-20 h-20 text-muted-foreground" />
-              </div>
+            <div className="flex justify-center mb-6">
+              <ProfileImage size="lg" showBadges />
             </div>
-            <h2 className="text-2xl font-bold text-center mb-2">Alex Media Pro</h2>
-            <p className="text-primary text-center font-medium mb-6">Senior Media Buyer</p>
-            
-            <div className="space-y-4">
+            <h2 className="text-2xl font-bold text-center mb-1">{siteConfig.personal.name}</h2>
+            <p className="text-primary text-center font-medium mb-6">{siteConfig.personal.primaryTitle}</p>
+
+            <div className="space-y-3">
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Briefcase className="w-4 h-4 text-primary" />
-                <span>6+ Years Experience</span>
+                <Briefcase className="w-4 h-4 text-primary shrink-0" />
+                <span>{siteConfig.personal.yearsExperience}+ Years Experience</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Globe className="w-4 h-4 text-blue-500" />
+                <Globe className="w-4 h-4 text-blue-500 shrink-0" />
                 <span>45+ Countries Targeted</span>
               </div>
               <div className="flex items-center gap-3 text-sm text-muted-foreground">
-                <Award className="w-4 h-4 text-accent" />
+                <Award className="w-4 h-4 text-accent shrink-0" />
                 <span>30+ Industries</span>
               </div>
+              <div className="flex items-center gap-3 text-sm text-muted-foreground">
+                <MapPin className="w-4 h-4 text-green-400 shrink-0" />
+                <span>{siteConfig.personal.location}</span>
+              </div>
+              <div className="flex items-center gap-3 text-sm text-muted-foreground">
+                <Mail className="w-4 h-4 text-pink-400 shrink-0" />
+                <a href={`mailto:${siteConfig.personal.email}`} className="hover:text-primary transition-colors truncate">
+                  {siteConfig.personal.email}
+                </a>
+              </div>
             </div>
+
+            {siteConfig.availability.status && (
+              <div className="mt-5 flex items-center gap-2 px-3 py-2 rounded-xl bg-green-500/10 border border-green-400/20">
+                <span className="relative flex h-2 w-2">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-green-400" />
+                </span>
+                <span className="text-xs text-green-400 font-medium">{siteConfig.availability.label}</span>
+              </div>
+            )}
           </div>
         </motion.div>
 

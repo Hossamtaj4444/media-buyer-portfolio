@@ -11,32 +11,34 @@ import {
   Calculator, Mail, FileText, Menu, X, Share2,
   GraduationCap, Library, Layers, Bot, BadgeCheck, FlaskConical
 } from "lucide-react";
-import { useState } from "react";
+import { useState, lazy, Suspense } from "react";
+import siteConfig from "@/config/site-config";
+import { LanguageProvider } from "@/contexts/LanguageContext";
 
-// Pages
-import Home from "@/pages/Home";
-import About from "@/pages/About";
-import Skills from "@/pages/Skills";
-import Services from "@/pages/Services";
-import Portfolio from "@/pages/Portfolio";
-import Analytics from "@/pages/Analytics";
-import MetaAds from "@/pages/MetaAds";
-import GoogleAds from "@/pages/GoogleAds";
-import KPI from "@/pages/KPI";
-import Tracking from "@/pages/Tracking";
-import Testimonials from "@/pages/Testimonials";
-import Certifications from "@/pages/Certifications";
-import Blog from "@/pages/Blog";
-import Tools from "@/pages/Tools";
-import Contact from "@/pages/Contact";
-import Resume from "@/pages/Resume";
-import SocialHub from "@/pages/SocialHub";
-import CoursesCenter from "@/pages/CoursesCenter";
-import DigitalLibrary from "@/pages/DigitalLibrary";
-import LearningHub from "@/pages/LearningHub";
-import AITools from "@/pages/AITools";
-import CertificationTracker from "@/pages/CertificationTracker";
-import MarketingToolsLab from "@/pages/MarketingToolsLab";
+// Pages — lazy-loaded for code splitting & performance
+const Home               = lazy(() => import("@/pages/Home"));
+const About              = lazy(() => import("@/pages/About"));
+const Skills             = lazy(() => import("@/pages/Skills"));
+const Services           = lazy(() => import("@/pages/Services"));
+const Portfolio          = lazy(() => import("@/pages/Portfolio"));
+const Analytics          = lazy(() => import("@/pages/Analytics"));
+const MetaAds            = lazy(() => import("@/pages/MetaAds"));
+const GoogleAds          = lazy(() => import("@/pages/GoogleAds"));
+const KPI                = lazy(() => import("@/pages/KPI"));
+const Tracking           = lazy(() => import("@/pages/Tracking"));
+const Testimonials       = lazy(() => import("@/pages/Testimonials"));
+const Certifications     = lazy(() => import("@/pages/Certifications"));
+const Blog               = lazy(() => import("@/pages/Blog"));
+const Tools              = lazy(() => import("@/pages/Tools"));
+const Contact            = lazy(() => import("@/pages/Contact"));
+const Resume             = lazy(() => import("@/pages/Resume"));
+const SocialHub          = lazy(() => import("@/pages/SocialHub"));
+const CoursesCenter      = lazy(() => import("@/pages/CoursesCenter"));
+const DigitalLibrary     = lazy(() => import("@/pages/DigitalLibrary"));
+const LearningHub        = lazy(() => import("@/pages/LearningHub"));
+const AITools            = lazy(() => import("@/pages/AITools"));
+const CertificationTracker = lazy(() => import("@/pages/CertificationTracker"));
+const MarketingToolsLab  = lazy(() => import("@/pages/MarketingToolsLab"));
 
 const queryClient = new QueryClient();
 
@@ -86,10 +88,10 @@ function Sidebar() {
       `}>
         <div className="p-6 border-b border-border">
           <div className="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mb-4 border border-primary/30 shadow-[0_0_15px_rgba(124,58,237,0.3)]">
-            <span className="text-xl font-bold text-primary">AM</span>
+            <span className="text-xl font-bold text-primary">{siteConfig.personal.initials}</span>
           </div>
-          <h2 className="text-xl font-bold text-foreground">Alex Media Pro</h2>
-          <p className="text-sm text-muted-foreground">Elite Media Buyer</p>
+          <h2 className="text-xl font-bold text-foreground">{siteConfig.personal.name}</h2>
+          <p className="text-sm text-muted-foreground">{siteConfig.personal.primaryTitle}</p>
         </div>
 
         <div className="flex-1 overflow-y-auto py-4 scrollbar-none">
@@ -126,9 +128,16 @@ function Layout({ children }: { children: React.ReactNode }) {
   );
 }
 
+const PageLoader = () => (
+  <div className="flex items-center justify-center min-h-[50vh]">
+    <div className="w-8 h-8 rounded-full border-2 border-primary border-t-transparent animate-spin" />
+  </div>
+);
+
 function Router() {
   return (
     <Layout>
+      <Suspense fallback={<PageLoader />}>
       <Switch>
         <Route path="/" component={Home} />
         <Route path="/about" component={About} />
@@ -155,20 +164,23 @@ function Router() {
         <Route path="/tools-lab" component={MarketingToolsLab} />
         <Route component={NotFound} />
       </Switch>
+      </Suspense>
     </Layout>
   );
 }
 
 function App() {
   return (
-    <QueryClientProvider client={queryClient}>
-      <TooltipProvider>
-        <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
-          <Router />
-        </WouterRouter>
-        <Toaster />
-      </TooltipProvider>
-    </QueryClientProvider>
+    <LanguageProvider>
+      <QueryClientProvider client={queryClient}>
+        <TooltipProvider>
+          <WouterRouter base={import.meta.env.BASE_URL.replace(/\/$/, "")}>
+            <Router />
+          </WouterRouter>
+          <Toaster />
+        </TooltipProvider>
+      </QueryClientProvider>
+    </LanguageProvider>
   );
 }
 

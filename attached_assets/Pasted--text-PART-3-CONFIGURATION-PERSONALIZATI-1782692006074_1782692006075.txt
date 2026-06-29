@@ -1,0 +1,375 @@
+```text
+====================================================
+PART 3 — CONFIGURATION, PERSONALIZATION & FINAL POLISH
+====================================================
+
+IMPORTANT
+
+This is the FINAL EXTENSION.
+
+Do NOT redesign anything.
+
+Do NOT replace any page.
+
+Do NOT change colors.
+
+Do NOT change typography.
+
+Do NOT change layouts.
+
+Do NOT change spacing.
+
+Do NOT change animations.
+
+Do NOT remove any feature.
+
+Do NOT modify existing components.
+
+Only ADD the following features.
+
+====================================================
+GLOBAL CONFIG SYSTEM
+====================================================
+
+Create one centralized configuration file.
+
+Suggested location
+
+/config/site-config.ts
+
+or
+
+/src/config/site-config.ts
+
+Everything personal should be editable from ONE place.
+
+Configuration includes
+
+Full Name
+
+Professional Title
+
+Short Bio
+
+Profile Photo
+
+Resume File
+
+Phone Number
+
+Email
+
+Location
+
+Website
+
+All Social Links
+
+Skills
+
+Certificates
+
+Languages
+
+Portfolio Data
+
+Case Studies
+
+Courses
+
+Books
+
+AI Tools
+
+Learning Progress
+
+Default Theme
+
+Accent Color
+
+Default Language
+
+Whenever this file changes,
+the entire website updates automatically.
+
+====================================================
+PROFILE PHOTO SYSTEM
+====================================================
+
+Create dedicated folder
+
+/public/images/
+
+Create placeholder image
+
+profile.jpg
+
+Whenever I replace
+
+/public/images/profile.jpg
+
+my real photo should automatically appear
+everywhere on the website.
+
+Places that should use the same image
+
+Hero
+
+Sidebar
+
+About
+
+Resume
+
+Profile Card
+
+Navigation Menu
+
+Admin Dashboard
+
+Hover Card
+
+No additional editing required.
+
+====================================================
+PERSONAL INFORMATION
+====================================================
+
+Prepare the project so I can later add:
+
+My Name
+
+Hossam Mohamed
+
+Professional Title
+
+Elite Media Buyer
+
+Performance Marketing Specialist
+
+Meta & Google Ads Expert
+
+Growth Marketing Consultant
+
+Current placeholders are acceptable until I update them.
+
+====================================================
+SOCIAL LINKS
+====================================================
+
+Create placeholder links only.
+
+Use
+
+#
+
+for every link.
+
+Prepare fields for
+
+Facebook
+
+Instagram
+
+LinkedIn
+
+TikTok
+
+YouTube
+
+GitHub
+
+WhatsApp
+
+Telegram
+
+Discord
+
+Threads
+
+X (Twitter)
+
+Email
+
+Website
+
+Later I will replace the links manually.
+
+====================================================
+MULTI LANGUAGE
+====================================================
+
+Prepare translation-ready architecture.
+
+Supported Languages
+
+English
+
+Arabic
+
+French
+
+German
+
+Spanish
+
+RTL Support
+
+Language Switcher
+
+Do NOT translate current content.
+
+Only prepare the structure.
+
+====================================================
+PWA SUPPORT
+====================================================
+
+Prepare project as Progressive Web App.
+
+Include
+
+Manifest
+
+Service Worker
+
+Offline Ready
+
+Install Button
+
+Mobile Splash Screen
+
+Application Icons
+
+App Name
+
+Theme Color
+
+====================================================
+SEO
+====================================================
+
+Prepare professional SEO.
+
+Meta Title
+
+Meta Description
+
+Keywords
+
+Canonical URL
+
+Open Graph
+
+Twitter Cards
+
+Schema.org
+
+robots.txt
+
+sitemap.xml
+
+Structured Data
+
+Social Preview Image Placeholder
+
+====================================================
+PERFORMANCE
+====================================================
+
+Optimize project.
+
+Lazy Loading
+
+Image Optimization
+
+Component Lazy Loading
+
+Code Splitting
+
+Accessibility
+
+Keyboard Navigation
+
+ARIA Labels
+
+Responsive Images
+
+Fast Rendering
+
+Clean Folder Structure
+
+Reusable Components
+
+====================================================
+FUTURE CONTENT PLACEHOLDERS
+====================================================
+
+Prepare folders
+
+/public/books/
+
+/public/courses/
+
+/public/certificates/
+
+/public/case-studies/
+
+/public/profile/
+
+/public/assets/
+
+Create placeholder files where appropriate.
+
+====================================================
+FINAL QUALITY CHECK
+====================================================
+
+Before finishing ensure:
+
+No existing section has been modified.
+
+No existing design has changed.
+
+No existing animation has changed.
+
+No existing colors have changed.
+
+No existing spacing has changed.
+
+No existing typography has changed.
+
+No existing responsiveness has changed.
+
+Only new features have been added.
+
+All new sections perfectly match the current design language.
+
+Everything feels like it was part of the original project from day one.
+
+====================================================
+FINAL GOAL
+====================================================
+
+The result should look like a premium SaaS product built by a world-class product design team.
+
+Quality Target
+
+Stripe
+
+Linear
+
+Notion
+
+Framer
+
+Vercel
+
+Meta Business Suite
+
+Google Analytics
+
+HubSpot
+
+The project should feel luxurious, modern, polished, interactive, scalable and production-ready while preserving the original design completely.
+```
