@@ -1,0 +1,421 @@
+```text
+====================================================
+PART 2 — ADD NEW FEATURES ONLY
+====================================================
+
+IMPORTANT
+
+Continue from the existing project.
+
+Do NOT rebuild anything.
+
+Do NOT modify any existing page.
+
+Only ADD the following sections.
+
+Every new section must use the existing design system automatically.
+
+====================================================
+SECTION 21
+
+COURSES CENTER
+====================================================
+
+Create a new page and homepage preview called:
+
+Courses Center
+
+Design Inspiration
+
+Udemy
+
+Coursera
+
+MasterClass
+
+Skillshare
+
+Layout
+
+Modern Glass Cards
+
+Responsive Grid
+
+Animated Hover
+
+Premium Dashboard Style
+
+Include
+
+Course Thumbnail Placeholder
+
+Course Title
+
+Instructor
+
+Category
+
+Duration
+
+Lessons Count
+
+Difficulty
+
+Rating
+
+Students Count
+
+Progress Bar
+
+Continue Learning Button
+
+Watch Course Button
+
+Bookmark Button
+
+Favorite Button
+
+Course Description
+
+Course Search
+
+Category Filters
+
+Sorting
+
+Pagination
+
+Categories
+
+Meta Ads
+
+Google Ads
+
+TikTok Ads
+
+Snapchat Ads
+
+Media Buying
+
+Marketing Psychology
+
+Creative Strategy
+
+Landing Pages
+
+Funnels
+
+Analytics
+
+Google Analytics 4
+
+Google Tag Manager
+
+Meta Pixel
+
+Conversions API
+
+Server Side Tracking
+
+Copywriting
+
+Scaling
+
+AI For Marketing
+
+Email Marketing
+
+SEO
+
+Responsive Design
+
+====================================================
+SECTION 22
+
+DIGITAL LIBRARY
+====================================================
+
+Create a premium Books & Resources page.
+
+Professional Digital Library.
+
+Include
+
+Large Search Bar
+
+Book Categories
+
+Filters
+
+Recommended Books
+
+Latest Books
+
+Popular Books
+
+Favorites
+
+Reading Progress
+
+Book Cover Placeholder
+
+Author
+
+Category
+
+Pages
+
+Language
+
+Description
+
+Download Button
+
+Read Online Button
+
+Bookmark
+
+Favorite
+
+Categories
+
+Media Buying
+
+Marketing
+
+Advertising
+
+Business
+
+Psychology
+
+Copywriting
+
+Analytics
+
+SEO
+
+Tracking
+
+AI
+
+Sales
+
+Entrepreneurship
+
+Productivity
+
+Create bookshelf style layout.
+
+====================================================
+SECTION 23
+
+LEARNING HUB
+====================================================
+
+Create a complete learning dashboard.
+
+Include
+
+Learning Roadmap
+
+Career Roadmap
+
+Skill Tree
+
+Learning Progress
+
+Certification Progress
+
+Recommended Resources
+
+Recommended Books
+
+Recommended Courses
+
+Recommended Videos
+
+Learning Timeline
+
+Daily Progress
+
+Weekly Progress
+
+Monthly Progress
+
+Achievement Cards
+
+XP System
+
+Level System
+
+Badges
+
+Completion Percentage
+
+Beautiful Charts
+
+Animated Statistics
+
+====================================================
+SECTION 24
+
+AI TOOLS
+====================================================
+
+Create premium cards for:
+
+ChatGPT
+
+Claude
+
+Google Gemini
+
+Perplexity
+
+Cursor AI
+
+v0
+
+Midjourney
+
+Canva AI
+
+Meta AI
+
+Google AI Studio
+
+NotebookLM
+
+Each Card Includes
+
+Logo Placeholder
+
+Description
+
+Main Use Cases
+
+Pros
+
+Category
+
+Official Website Placeholder
+
+Quick Access Button
+
+Favorite Button
+
+Bookmark
+
+Search
+
+Category Filters
+
+====================================================
+SECTION 25
+
+CERTIFICATION TRACKER
+====================================================
+
+Professional Dashboard.
+
+Include
+
+Meta Certification
+
+Google Certification
+
+TikTok Certification
+
+HubSpot
+
+LinkedIn
+
+Snapchat
+
+Status
+
+Completed
+
+In Progress
+
+Planned
+
+Progress Percentage
+
+Issue Date
+
+Expiration Date
+
+Renewal Reminder
+
+Achievement Timeline
+
+Certificate Placeholder
+
+====================================================
+SECTION 26
+
+MARKETING TOOLS LAB
+====================================================
+
+Interactive Calculators
+
+ROI Calculator
+
+ROAS Calculator
+
+CPA Calculator
+
+CTR Calculator
+
+CPM Calculator
+
+CPC Calculator
+
+CAC Calculator
+
+LTV Calculator
+
+AOV Calculator
+
+Revenue Calculator
+
+Profit Calculator
+
+Break-even Calculator
+
+Currency Converter
+
+Each Calculator
+
+Modern UI
+
+Animated Results
+
+Glass Cards
+
+Responsive
+
+Fast Calculation
+
+====================================================
+
+All new pages must automatically appear inside the existing navigation menu.
+
+Do NOT change the current navigation style.
+
+Only add new menu items.
+
+Maintain the same animations.
+
+Maintain the same spacing.
+
+Maintain the same responsiveness.
+
+Maintain the same UI system.
+
+Maintain the same premium SaaS quality.
+
+Do NOT edit any previous section.
+```

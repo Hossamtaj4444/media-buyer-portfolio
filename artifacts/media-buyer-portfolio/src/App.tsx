@@ -8,7 +8,8 @@ import {
   Home as HomeIcon, User, Code2, Briefcase, FolderOpen, 
   BarChart3, LayoutDashboard, Search, PieChart, 
   Target, MessageSquare, Award, BookOpen, 
-  Calculator, Mail, FileText, Menu, X, Share2
+  Calculator, Mail, FileText, Menu, X, Share2,
+  GraduationCap, Library, Layers, Bot, BadgeCheck, FlaskConical
 } from "lucide-react";
 import { useState } from "react";
 
@@ -30,6 +31,12 @@ import Tools from "@/pages/Tools";
 import Contact from "@/pages/Contact";
 import Resume from "@/pages/Resume";
 import SocialHub from "@/pages/SocialHub";
+import CoursesCenter from "@/pages/CoursesCenter";
+import DigitalLibrary from "@/pages/DigitalLibrary";
+import LearningHub from "@/pages/LearningHub";
+import AITools from "@/pages/AITools";
+import CertificationTracker from "@/pages/CertificationTracker";
+import MarketingToolsLab from "@/pages/MarketingToolsLab";
 
 const queryClient = new QueryClient();
 
@@ -55,6 +62,12 @@ function Sidebar() {
     { href: "/contact", label: "Contact", icon: Mail },
     { href: "/resume", label: "Resume", icon: FileText },
     { href: "/social", label: "Social Hub", icon: Share2 },
+    { href: "/courses", label: "Courses Center", icon: GraduationCap },
+    { href: "/library", label: "Digital Library", icon: Library },
+    { href: "/learning", label: "Learning Hub", icon: Layers },
+    { href: "/ai-tools", label: "AI Tools", icon: Bot },
+    { href: "/cert-tracker", label: "Cert Tracker", icon: BadgeCheck },
+    { href: "/tools-lab", label: "Tools Lab", icon: FlaskConical },
   ];
 
   return (
@@ -134,6 +147,12 @@ function Router() {
         <Route path="/contact" component={Contact} />
         <Route path="/resume" component={Resume} />
         <Route path="/social" component={SocialHub} />
+        <Route path="/courses" component={CoursesCenter} />
+        <Route path="/library" component={DigitalLibrary} />
+        <Route path="/learning" component={LearningHub} />
+        <Route path="/ai-tools" component={AITools} />
+        <Route path="/cert-tracker" component={CertificationTracker} />
+        <Route path="/tools-lab" component={MarketingToolsLab} />
         <Route component={NotFound} />
       </Switch>
     </Layout>
